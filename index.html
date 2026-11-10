@@ -566,12 +566,12 @@
               <span class="cv-project-where" data-i18n="cv-project-where-071">— Proyecto personal</span>
               </div>
               <p class="cv-project-desc" data-i18n="cv-project-desc-090">
-              Asistente de IA con streaming de respuestas en tiempo real vía Server-Sent Events. Múltiples conversaciones en sidebar, historial persistente, renderizado de Markdown con resaltado de código e integración con la API de Groq (Llama 3.3 70B).
+              Asistente de IA con streaming de respuestas en tiempo real vía Server-Sent Events. Múltiples conversaciones en sidebar, historial persistente, renderizado de Markdown con resaltado de código e integración con la API de Groq (GPT-OSS 120B).
               </p>
               <div class="cv-project-reasoning">
                 <div class="cv-project-reasoning-label" data-i18n="cv-project-reasoning-label-041">// Por qué estas tecnologías</div>
                 <p data-i18n="p-092">
-                Elegí <strong>Vue 3 + Pinia</strong> deliberadamente para expandir mi stack más allá de React. <strong>SSE sobre WebSockets</strong> porque el flujo es unidireccional — más simple y eficiente para streaming de tokens. <strong>Groq (Llama 3.3 70B)</strong> por su velocidad de inferencia superior, clave para el efecto de escritura fluida en tiempo real.
+                Elegí <strong>Vue 3 + Pinia</strong> deliberadamente para expandir mi stack más allá de React. <strong>SSE sobre WebSockets</strong> porque el flujo es unidireccional — más simple y eficiente para streaming de tokens. <strong>Groq (GPT-OSS 120B)</strong> por su velocidad de inferencia y su plan gratuito, clave para el efecto de escritura fluida en tiempo real. Cuando Groq retiró Llama 3.3, diagnostiqué el error en producción y migré de modelo cambiando una sola línea del backend.
                 </p>
               </div>
               <div class="cv-project-tags">
@@ -584,7 +584,7 @@
                 <span class="tag"><svg aria-hidden="true" fill="#06B6D4" focusable="false" height="14" viewBox="0 0 24 24" width="14"><use href="#icon-08"></use></svg>Tailwind CSS</span>
                 <span class="tag">SSE</span>
                 <span class="tag">Groq API</span>
-                <span class="tag">LLaMA 3.3</span>
+                <span class="tag">GPT-OSS 120B</span>
                 <span class="tag">Streaming</span>
               </div>
             </div>
@@ -605,12 +605,12 @@
               <span class="cv-project-where" data-i18n="cv-project-where-071">— Proyecto personal</span>
               </div>
               <p class="cv-project-desc" data-i18n="cv-project-desc-096">
-              Dashboard completo de mercado de valores con datos en tiempo real vía Finnhub API. Incluye vista general del mercado (S&amp;P 500, Nasdaq, Dow Jones), watchlist con sparklines, gráficas de velas con indicadores MA, comparación de hasta 4 acciones, calendario de earnings, alertas de precio y un modelo de predicción técnica basado en RSI, momentum y medias móviles.
+              Dashboard completo de mercado de valores con precios, noticias y earnings en tiempo real vía Finnhub API, e histórico de precios vía Yahoo Finance. Incluye vista general del mercado (S&amp;P 500, Nasdaq, Dow Jones), watchlist con sparklines, gráficas de velas con indicadores MA, comparación de hasta 4 acciones, calendario de earnings, alertas de precio y un modelo de predicción técnica basado en RSI, momentum y medias móviles.
               </p>
               <div class="cv-project-reasoning">
                 <div class="cv-project-reasoning-label" data-i18n="cv-project-reasoning-label-041">// Por qué estas tecnologías</div>
                 <p data-i18n="p-098">
-                <strong>Next.js con App Router</strong> fue la elección central: las API Routes del servidor permiten proxear las llamadas a Finnhub sin exponer la API key al cliente. <strong>TanStack Query</strong> para data fetching con cache y refetch automático cada 30 segundos. <strong>Zustand</strong> para estado global persistente de watchlist y alertas. <strong>TradingView Lightweight Charts</strong> por ser la librería de gráficas financieras más performante del ecosistema web.
+                <strong>Next.js con App Router</strong> fue la elección central: las API Routes del servidor permiten proxear las llamadas a Finnhub y Yahoo Finance sin exponer la API key al cliente. Como el endpoint de velas históricas de Finnhub es de pago, integré Yahoo Finance y adapté su respuesta al mismo formato para no tocar el frontend. <strong>TanStack Query</strong> para data fetching con cache y refetch automático cada 30 segundos. <strong>Zustand</strong> para estado global persistente de watchlist y alertas. <strong>TradingView Lightweight Charts</strong> por ser la librería de gráficas financieras más performante del ecosistema web.
                 </p>
               </div>
               <div class="cv-project-tags">
@@ -621,6 +621,7 @@
               <span class="tag"><svg aria-hidden="true" fill="#764ABC" focusable="false" height="14" viewBox="0 0 24 24" width="14"><path d="M16.634 16.504c.87-.075 1.543-.84 1.5-1.754-.047-.914-.796-1.648-1.709-1.648h-.061a1.71 1.71 0 0 0-1.648 1.769c.03.479.226.869.494 1.153C14.5 19.569 12.75 20.5 10.5 20.5c-1.334 0-2.458-.426-3.305-1.235L6.5 18.62V17c0-.552-.448-1-1-1H3c-.552 0-1 .448-1 1v3c0 .552.448 1 1 1h2.5c.552 0 1-.448 1-1v-.163A7.5 7.5 0 0 0 10.5 21.5c3.014 0 5.417-1.629 6.134-5z"></path></svg>Zustand</span>
               <span class="tag">TradingView Charts</span>
               <span class="tag">Finnhub API</span>
+              <span class="tag">Yahoo Finance</span>
               <span class="tag">shadcn/ui</span>
               </div>
             </div>
