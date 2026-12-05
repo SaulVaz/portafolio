@@ -22,20 +22,20 @@ window.Portfolio.translations = {
     "en": "contact"
   },
   "hero-tag-006": {
-    "es": "Disponible para proyectos",
-    "en": "Available for projects"
+    "es": "Abierto a nuevas oportunidades",
+    "en": "Open to new opportunities"
   },
   "span-007": {
     "es": "Hola, soy ",
     "en": "Hi, I'm "
   },
   "role-line-008": {
-    "es": "Full Stack Developer & Data Scientist",
-    "en": "Full Stack Developer & Data Scientist"
+    "es": "AI & Full Stack Developer",
+    "en": "AI & Full Stack Developer"
   },
   "hero-desc-009": {
-    "es": "Construyo aplicaciones web completas y modelos de datos que resuelven problemas reales — del backend al frontend, de la idea al deploy y del dataset al modelo en producción.",
-    "en": "I build complete web applications and data models that solve real problems — from backend to frontend, from dataset to production model."
+    "es": "Construyo aplicaciones con IA y sistemas web completos que resuelven problemas reales — del prompt a producción, del dataset al modelo y de la idea al deploy.",
+    "en": "I build AI-powered applications and complete web systems that solve real problems — from prompt to production, from dataset to model and from idea to deploy."
   },
   "btn-010": {
     "es": "Ver proyectos →",
@@ -66,8 +66,8 @@ window.Portfolio.translations = {
     "en": "I move comfortably between <span class='highlight'>full stack web development</span> and <span class='highlight'>data analysis / ML</span>. I enjoy building products that combine great user experience with solid technical decisions on the backend."
   },
   "p-017": {
-    "es": "He trabajado con equipos reales en proyectos para empresas como Softtek y Arca Continental, y tengo experiencia práctica en procesos ETL, REST APIs, modelos predictivos y aplicaciones web modernas.",
-    "en": "I've worked with real teams on projects for companies like Softtek and Arca Continental, with hands-on experience in ETL processes, REST APIs, predictive models and modern web applications."
+    "es": "Actualmente formo parte del equipo de una startup donde construimos un ERP para una financiera automotriz con un flujo de desarrollo asistido por agentes de IA. Antes trabajé en Clarios y en proyectos para Softtek y Arca Continental, con experiencia práctica en LLMs, procesos ETL, REST APIs, modelos predictivos y aplicaciones web modernas.",
+    "en": "I'm currently part of a startup team building an ERP for an auto lending company with an AI-agent-assisted development workflow. Before that I worked at Clarios and on projects for Softtek and Arca Continental, with hands-on experience in LLMs, ETL processes, REST APIs, predictive models and modern web applications."
   },
   "stat-label-018": {
     "es": "Educación",
@@ -128,6 +128,22 @@ window.Portfolio.translations = {
   "exp-desc-032": {
     "es": "Brindé soporte al equipo de ventas resolviendo problemas digitales y desarrollando soluciones técnicas para optimizar su flujo de trabajo. Diseñé y construí un dashboard completo manejando extracción de base de datos y el proceso ETL completo. Implementé pipelines de datos en Python para automatizar la extracción, transformación y carga de información.",
     "en": "Provided support to the sales team by solving digital problems and developing technical solutions to optimize their workflow. Designed and built a complete dashboard handling database extraction and the full ETL process. Implemented Python data pipelines to automate the extraction, transformation and loading of information."
+  },
+  "exp-date-040": {
+    "es": "Ago 2026 — Actual",
+    "en": "Aug 2026 — Present"
+  },
+  "exp-role-041": {
+    "es": "Ingeniero de Software · Desarrollo asistido por IA",
+    "en": "Software Engineer · AI-Assisted Development"
+  },
+  "exp-company-042": {
+    "es": "Startup de software · Monterrey, México",
+    "en": "Software startup · Monterrey, Mexico"
+  },
+  "exp-desc-043": {
+    "es": "Formo parte del equipo que desarrolla un ERP a la medida para una financiera automotriz, que reemplaza procesos en Excel y hoy corre en producción. Traduzco reglas de negocio a especificaciones técnicas, trabajo con agentes de IA (Codex y Claude Code) para construirlas y reviso, pruebo y documento cada entrega. Python, FastAPI, PostgreSQL, React y TypeScript.",
+    "en": "Part of the team building a custom ERP for an auto lending company that replaces spreadsheet-based operations and now runs in production. I translate business rules into technical specifications, work with AI coding agents (Codex and Claude Code) to build them, and review, test and document every delivery. Python, FastAPI, PostgreSQL, React and TypeScript."
   },
   "exp-role-033": {
     "es": "Ingeniería en Tecnologías Computacionales",
