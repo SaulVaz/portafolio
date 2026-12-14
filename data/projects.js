@@ -5,6 +5,7 @@
  * Campos de texto: un string (igual en ambos idiomas) o { "es": "...", "en": "..." }.
  * "description" y "reasoning" aceptan <strong>.
  * "categories": "webdev" (Full Stack) y/o "data" (Data Science).
+ * "image" (opcional): { "src": "assets/projects/....webp", "alt": {...} }, captura 1200x750 (16:10).
  * Etiquetas: "icon" es un id de los <symbol> de index.html (icon-01...), o "path" con el trazo SVG.
  *
  * Es un .js (no .json) para que la pagina funcione tambien abierta con doble clic, sin servidor.
@@ -407,6 +408,13 @@ window.Portfolio.projects = [
       "es": "— Proyecto personal",
       "en": "— Personal project"
     },
+    "image": {
+      "src": "assets/projects/gymapp.webp",
+      "alt": {
+        "es": "Pantallas de inicio, rutinas y ejercicios de GymApp",
+        "en": "GymApp welcome, routines and exercises screens"
+      }
+    },
     "description": {
       "es": "App móvil multiplataforma para gestión de rutinas de gimnasio. REST API con 20+ endpoints, auth JWT con roles, catálogo de 19 ejercicios, sistema de favoritos y registro de progreso. Base de datos con 8 tablas relacionales en PostgreSQL.",
       "en": "Complete cross-platform mobile app for gym routine management. I built a REST API with 20+ endpoints handling JWT authentication with roles, full CRUD for routines, a catalog of 19 exercises by muscle group, a favorites system, and session tracking with detailed progress history. The mobile frontend includes persistent auth, real-time workout tracking with weight/reps logging and progress stats. Database modeled with 8 relational tables in PostgreSQL."
@@ -549,6 +557,13 @@ window.Portfolio.projects = [
       "es": "— Proyecto personal",
       "en": "— Personal project"
     },
+    "image": {
+      "src": "assets/projects/ai-chat-assistant.webp",
+      "alt": {
+        "es": "Conversación en el AI Chat Assistant con respuesta y bloque de código",
+        "en": "AI Chat Assistant conversation with an answer and a code block"
+      }
+    },
     "description": {
       "es": "Asistente de IA con streaming de respuestas en tiempo real vía Server-Sent Events. Múltiples conversaciones en sidebar, historial persistente, renderizado de Markdown con resaltado de código e integración con la API de Groq (GPT-OSS 120B).",
       "en": "AI Chat Assistant with real-time response streaming via Server-Sent Events. Supports multiple simultaneous conversations in a sidebar, persistent history with localStorage, full Markdown rendering with code block highlighting, and a polished dark theme. Integrated the Groq API (GPT-OSS 120B) as the language model for fast, high-quality responses."
@@ -632,6 +647,13 @@ window.Portfolio.projects = [
     "where": {
       "es": "— Proyecto personal",
       "en": "— Personal project"
+    },
+    "image": {
+      "src": "assets/projects/stockdash.webp",
+      "alt": {
+        "es": "Vista general de mercado en StockDash con índices, watchlist y noticias",
+        "en": "StockDash market overview with indices, watchlist and news"
+      }
     },
     "description": {
       "es": "Dashboard completo de mercado de valores con precios, noticias y earnings en tiempo real vía Finnhub API, e histórico de precios vía Yahoo Finance. Incluye vista general del mercado (S&P 500, Nasdaq, Dow Jones), watchlist con sparklines, gráficas de velas con indicadores MA, comparación de hasta 4 acciones, calendario de earnings, alertas de precio y un modelo de predicción técnica basado en RSI, momentum y medias móviles.",
@@ -776,6 +798,13 @@ window.Portfolio.projects = [
       "es": "— Proyecto personal",
       "en": "— Personal project"
     },
+    "image": {
+      "src": "assets/projects/sentimx.webp",
+      "alt": {
+        "es": "SentiMX clasificando reseñas como positivas, negativas y neutras",
+        "en": "SentiMX classifying reviews as positive, negative and neutral"
+      }
+    },
     "description": {
       "es": "Herramienta de NLP para analizar el sentimiento de reviews en español. Comparé TF-IDF + SVM (66.7% accuracy) contra pysentimiento con BETO fine-tuned (90.5% accuracy). Backend con FastAPI deployado en Hugging Face Spaces con Docker y frontend dashboard en React con análisis individual y masivo de CSVs.",
       "en": "NLP tool for sentiment analysis of Spanish-language reviews. Includes an ML research phase comparing TF-IDF + SVM (66.7% accuracy) against pysentimiento with fine-tuned BETO (90.5% accuracy), selecting the pre-trained model for production. The backend is a REST API built with FastAPI deployed to Hugging Face Spaces with Docker, and the frontend is an interactive React dashboard supporting individual text analysis and bulk CSV analysis with distribution charts."
@@ -867,6 +896,13 @@ window.Portfolio.projects = [
     "where": {
       "es": "— Proyecto personal",
       "en": "— Personal project"
+    },
+    "image": {
+      "src": "assets/projects/soundmatch.webp",
+      "alt": {
+        "es": "Panel de SoundMatch con canciones favoritas y recomendaciones",
+        "en": "SoundMatch dashboard with favorite songs and recommendations"
+      }
     },
     "description": {
       "es": "App web que conecta tu cuenta de Spotify y usa Machine Learning para recomendarte canciones nuevas basadas en tu historial real. Integré Last.fm para enriquecer artistas con géneros y mood tags reales, construí un modelo de similitud de coseno con feature engineering propio, añadí explicabilidad visual y lo deployé completamente en producción con Docker + Render (backend) y Vercel (frontend).",

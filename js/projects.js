@@ -49,6 +49,33 @@
     return svg;
   }
 
+  // Captura del proyecto. Si hay demo, la imagen lleva a ella; si no, al primer enlace.
+  function renderMedia(project, language) {
+    const figure = el('figure', 'cv-project-media');
+    const img = el('img');
+    img.src = project.image.src;
+    img.alt = pick(project.image.alt, language);
+    img.width = 1200;
+    img.height = 750;
+    img.loading = 'lazy';
+    img.decoding = 'async';
+
+    const links = project.links || [];
+    const target = links.find(link => /demo/i.test(pick(link.label, 'es'))) || links[0];
+    if (!target) {
+      figure.appendChild(img);
+      return figure;
+    }
+    const anchor = el('a', 'cv-project-media-link');
+    anchor.href = target.href;
+    anchor.target = '_blank';
+    anchor.rel = 'noopener';
+    anchor.setAttribute('aria-label', pick(project.title, language) + ' — ' + pick(target.label, language));
+    anchor.appendChild(img);
+    figure.appendChild(anchor);
+    return figure;
+  }
+
   function renderProject(project, language) {
     const article = el('article', 'cv-project');
     article.dataset.category = (project.categories || []).join(' ');
@@ -79,6 +106,8 @@
       el('span', 'cv-project-where', pick(project.where, language))
     );
     body.appendChild(header);
+
+    if (project.image?.src) body.appendChild(renderMedia(project, language));
 
     // El texto viene de nuestro propio JSON y puede incluir <strong>.
     const description = el('p', 'cv-project-desc');
