@@ -1,0 +1,206 @@
+/* Modo claro. El tema se aplica con data-theme en <html> (ver js/theme.js). */
+:root {
+  color-scheme: dark;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f7f7fb;
+  --surface: #ffffff;
+  --border: #d9d9e6;
+  --accent: #5b47f0;
+  --accent2: #7c6aff;
+  --text: #1a1a2e;
+  --muted: #55556e;
+  --card: #ffffff;
+  --white: #0e0e1a;
+}
+
+[data-theme="light"] body::before {
+  opacity: 0.5;
+}
+
+[data-theme="light"] .glow-orb-1 {
+  --orb: 124, 106, 255;
+  opacity: 0.08;
+}
+
+[data-theme="light"] .glow-orb-2 {
+  --orb: 165, 153, 255;
+  opacity: 0.08;
+}
+
+[data-theme="light"] nav {
+  background: rgba(247, 247, 251, 0.85);
+  border-bottom-color: #e6e6f0;
+}
+
+[data-theme="light"] .hero-tag {
+  background: rgba(91, 71, 240, 0.06);
+  border-color: rgba(91, 71, 240, 0.2);
+  color: #3d3d56;
+}
+
+[data-theme="light"] .btn-primary {
+  background: #1a1a2e;
+  color: #ffffff;
+  border-color: #1a1a2e;
+}
+
+[data-theme="light"] .btn-primary:hover {
+  background: #2a2a44;
+  border-color: #2a2a44;
+  box-shadow: 0 8px 24px rgba(26, 26, 46, 0.2);
+}
+
+[data-theme="light"] .btn-cv,
+[data-theme="light"] .btn-cv:hover {
+  color: #ffffff;
+}
+
+[data-theme="light"] .btn-cv:hover {
+  background: linear-gradient(135deg, #4a37d8, #6a58f0);
+  box-shadow: 0 8px 24px rgba(91, 71, 240, 0.3);
+}
+
+[data-theme="light"] .section-label,
+[data-theme="light"] .stat-label {
+  color: #5f5f78;
+}
+
+[data-theme="light"] .section-label::after {
+  background: #5f5f78;
+}
+
+[data-theme="light"] .stat-card,
+[data-theme="light"] .skill-chip,
+[data-theme="light"] .contact-btn {
+  border-color: #e3e3ee;
+  box-shadow: 0 1px 2px rgba(26, 26, 46, 0.04);
+}
+
+[data-theme="light"] .stat-card:hover,
+[data-theme="light"] .skill-chip:hover,
+[data-theme="light"] .contact-btn:hover {
+  border-color: #a9a3e8;
+}
+
+[data-theme="light"] #skills,
+[data-theme="light"] #contact {
+  background: #efeff6;
+  border-color: #e3e3ee;
+}
+
+[data-theme="light"] .skill-dot {
+  background: #b9b9cc;
+}
+
+[data-theme="light"] .cv-project,
+[data-theme="light"] .cv-project:first-child {
+  border-color: #e3e3ee;
+}
+
+[data-theme="light"] .cv-project:hover {
+  background: rgba(91, 71, 240, 0.03);
+}
+
+[data-theme="light"] .cv-project-type,
+[data-theme="light"] .tag,
+[data-theme="light"] .nav-btn {
+  background: rgba(26, 26, 46, 0.04);
+  border-color: rgba(26, 26, 46, 0.12);
+  color: #4a4a62;
+}
+
+[data-theme="light"] .nav-btn:hover {
+  background: rgba(26, 26, 46, 0.08);
+  border-color: #1a1a2e;
+  color: #1a1a2e;
+}
+
+[data-theme="light"] .cv-project-where,
+[data-theme="light"] .exp-company {
+  color: #5f5f78;
+}
+
+[data-theme="light"] .cv-project-link:hover {
+  border-color: #8a8aa0;
+}
+
+[data-theme="light"] .cv-project-reasoning {
+  background: rgba(91, 71, 240, 0.04);
+  border-left-color: #a9a3e8;
+}
+
+[data-theme="light"] .cv-project-reasoning-label {
+  color: #5f5f78;
+}
+
+[data-theme="light"] .timeline-line {
+  background: #e3e3ee;
+}
+
+[data-theme="light"] .timeline-dot {
+  background: #a9a3e8;
+  box-shadow: 0 0 0 3px var(--bg), 0 0 0 4px #d9d9e6;
+}
+
+[data-theme="light"] footer {
+  border-top-color: #e3e3ee;
+}
+
+[data-theme="light"] footer span,
+[data-theme="light"] .highlight {
+  color: #2a2a44;
+}
+
+[data-theme="light"] .certificate-badge {
+  filter: drop-shadow(0 2px 8px rgba(26, 26, 46, 0.15));
+}
+
+[data-theme="light"] ::-webkit-scrollbar-thumb {
+  background: #c9c9da;
+}
+
+/* Boton de tema */
+.theme-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 26px;
+  padding: 0;
+}
+
+.theme-btn svg {
+  width: 14px;
+  height: 14px;
+}
+
+.theme-btn .icon-sun {
+  display: none;
+}
+
+[data-theme="light"] .theme-btn .icon-sun {
+  display: block;
+}
+
+[data-theme="light"] .theme-btn .icon-moon {
+  display: none;
+}
+
+/* Transicion suave solo al cambiar de tema, no al cargar. */
+.theme-switching,
+.theme-switching *,
+.theme-switching *::before,
+.theme-switching *::after {
+  transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease !important;
+}
+
+[data-theme="light"] .form-status[data-kind="success"] {
+  color: #15803d;
+}
+
+[data-theme="light"] .form-status[data-kind="error"] {
+  color: #b91c1c;
+}

@@ -21,12 +21,15 @@
       });
       document.documentElement.lang = language;
       button.textContent = language === 'en' ? 'ES' : 'EN';
-      button.setAttribute('aria-label', language === 'en' ? 'Switch language to Spanish' : 'Cambiar idioma a ingles');
+      // El nombre accesible empieza con el texto visible (EN/ES).
+      button.setAttribute('aria-label', language === 'en' ? 'ES – Switch language to Spanish' : 'EN – Cambiar idioma a inglés');
       button.title = button.getAttribute('aria-label');
       document.getElementById('backToTop')?.setAttribute('aria-label', language === 'en' ? 'Back to top' : 'Volver arriba');
       try { localStorage.setItem('portfolio-language', language); } catch {}
+      document.dispatchEvent(new CustomEvent('portfolio:languagechange', { detail: { language } }));
       document.dispatchEvent(new Event('portfolio:layoutchange'));
     }
+    portfolio.getLanguage = () => language;
     button.addEventListener('click', () => applyLanguage(language === 'es' ? 'en' : 'es'));
     applyLanguage(language);
   };

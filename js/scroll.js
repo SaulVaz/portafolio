@@ -7,16 +7,26 @@
     const progress = document.getElementById('scrollProgress');
     const backToTop = document.getElementById('backToTop');
     let pending = false;
+    // Medidas cacheadas: leerlas en cada scroll fuerza recalculos de layout.
+    let sectionTops = [];
+    let maxScroll = 0;
+    let measured = false;
+    function measure() {
+      const top = window.scrollY;
+      sectionTops = sections.map(section => ({ id: section.id, top: section.getBoundingClientRect().top + top }));
+      maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+      measured = true;
+    }
     function update() {
       pending = false;
+      if (!measured) measure();
       const top = window.scrollY;
-      const height = document.documentElement.scrollHeight - window.innerHeight;
+      const height = maxScroll;
       if (progress) progress.style.width = (height > 0 ? Math.min(100, Math.max(0, top / height * 100)) : 0) + '%';
       backToTop?.classList.toggle('visible', top > 600);
       let current = '';
-      sections.forEach(section => {
-        const sectionTop = section.getBoundingClientRect().top + top;
-        if (top >= sectionTop - 200) current = section.id;
+      sectionTops.forEach(section => {
+        if (top >= section.top - 200) current = section.id;
       });
       links.forEach(link => {
         const active = link.getAttribute('href') === '#' + current;
@@ -31,13 +41,18 @@
       requestAnimationFrame(update);
     }
     window.addEventListener('scroll', scheduleUpdate, { passive: true });
-    window.addEventListener('resize', scheduleUpdate);
-    window.addEventListener('load', scheduleUpdate);
-    document.addEventListener('portfolio:layoutchange', scheduleUpdate);
+    function remeasure() {
+      measured = false;
+      scheduleUpdate();
+    }
+    window.addEventListener('resize', remeasure);
+    window.addEventListener('load', remeasure);
+    document.addEventListener('portfolio:layoutchange', remeasure);
+    if ('ResizeObserver' in window) new ResizeObserver(remeasure).observe(document.body);
     backToTop?.addEventListener('click', () => {
       const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' });
     });
-    update();
+    scheduleUpdate();
   };
 })();

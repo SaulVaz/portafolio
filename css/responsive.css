@@ -60,6 +60,9 @@
   .timeline-line {
     display: none;
   }
+  .form-row {
+    grid-template-columns: 1fr;
+  }
   footer {
     padding: 1.5rem;
   }
